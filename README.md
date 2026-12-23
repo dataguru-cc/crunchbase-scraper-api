@@ -2,14 +2,14 @@
 
 Scrape Crunchbase with a JSON API. This repo has working Python examples for DataGuru's Crunchbase scraper APIs: Crunchbase Organization Details and Crunchbase Organization Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0022 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Crunchbase APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
 | [Crunchbase Organization Details](#crunchbase-organization-details) | Get a company's Crunchbase profile from its Crunchbase organization URL, including description, website, headquarters, industries, employee range, rank, founders, key people, funding rounds, investors, investments, acquisitions, similar companies, news and contact links. | $0.0022 | [https://dataguru.cc/apis/crunchbase-organization-details/](https://dataguru.cc/apis/crunchbase-organization-details/) |
-| [Crunchbase Organization Search](#crunchbase-organization-search) | Search Crunchbase by company name or keyword and get matching organizations with their Crunchbase URLs, permalinks, short descriptions and logos. | $0.0012 | [https://dataguru.cc/apis/crunchbase-organization-search/](https://dataguru.cc/apis/crunchbase-organization-search/) |
+| [Crunchbase Organization Search](#crunchbase-organization-search) | Search Crunchbase by company name or keyword and get matching organizations with their Crunchbase URLs, permalinks, short descriptions and logos. | $0.0272 | [https://dataguru.cc/apis/crunchbase-organization-search/](https://dataguru.cc/apis/crunchbase-organization-search/) |
 
 ## Quick start
 
@@ -702,7 +702,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search Crunchbase by company name or keyword and get matching organizations with their Crunchbase URLs, permalinks, short descriptions and logos.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/crunchbase/organizations/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0272 per request ($27.20 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/crunchbase-organization-search/
 - Documentation: https://dataguru.cc/documentation/crunchbase-organization-search/
