@@ -1,8 +1,8 @@
 """Crunchbase scraper API: asyncio + httpx example.
 
 Runs DataGuru's Crunchbase APIs and prints the JSON they return:
-  - Crunchbase Organization Details: $0.0022 per successful request ($2.20 per 1,000)
-  - Crunchbase Organization Search: $0.0272 per request ($27.20 per 1,000)
+  - Crunchbase Organization Details: $0.0033 per successful request ($3.30 per 1,000)
+  - Crunchbase Organization Search: $0.0033 per successful request ($3.30 per 1,000)
 
 Setup:
     pip install -r requirements.txt
