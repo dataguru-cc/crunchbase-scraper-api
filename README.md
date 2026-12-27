@@ -45,7 +45,7 @@ Get a company's Crunchbase profile from its Crunchbase organization URL, includi
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/crunchbase/organizations/details`
 - Price: $0.0033 per successful request ($3.30 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/crunchbase-organization-details/
 - Documentation: https://dataguru.cc/documentation/crunchbase-organization-details/
 
@@ -703,7 +703,7 @@ Search Crunchbase by company name or keyword and get matching organizations with
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/crunchbase/organizations/search`
 - Price: $0.0033 per successful request ($3.30 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/crunchbase-organization-search/
 - Documentation: https://dataguru.cc/documentation/crunchbase-organization-search/
 
